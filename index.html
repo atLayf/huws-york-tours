@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Huw's Hysterical History · York's funniest walking tour</title>
+<meta name="description" content="The funniest walking tour in York. 1,900 years of Vikings, plague and highwaymen with all the boring bits binned. 90 minutes with Huw, the 16-year-old who actually makes it fun. From £12.">
+<meta property="og:title" content="Huw's Hysterical History · York's funniest walking tour">
+<meta property="og:description" content="1,900 years of York with all the boring bits binned. 90 minutes with Huw. From £12.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@500;700&family=Hanken+Grotesk:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#170C22;
+    --ink2:#26123A;
+    --paper:#FFF3E1;
+    --paper2:#FBE7C6;
+    --tang:#FF5A2C;
+    --gold:#FFC23C;
+    --pink:#FF3D8B;
+    --lime:#C8F23A;
+    --teal:#12C6B4;
+    --black:#120A18;
+    --shadow:6px 6px 0 var(--black);
+    --shadow-lg:10px 10px 0 var(--black);
+    --disp:"Anton",Impact,sans-serif;
+    --body:"Hanken Grotesk",system-ui,sans-serif;
+    --hand:"Caveat",cursive;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{font-family:var(--body);background:var(--ink);color:var(--paper);line-height:1.5;overflow-x:hidden;font-weight:500}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+  .wrap{width:min(1200px,92vw);margin-inline:auto}
+  .disp{font-family:var(--disp);font-weight:400;letter-spacing:.01em;line-height:.92;text-transform:uppercase}
+  .hand{font-family:var(--hand);font-weight:700}
+
+  /* highlight boxes for headline pop */
+  .hl{display:inline-block;padding:0 .12em;color:#fff;box-shadow:4px 4px 0 var(--black);transform:rotate(-2deg)}
+  .hl.t{background:var(--tang)} .hl.p{background:var(--pink)} .hl.g{background:var(--gold);color:var(--black)} .hl.l{background:var(--lime);color:var(--black)} .hl.tl{background:var(--teal);color:var(--black)}
+  .stroke{-webkit-text-stroke:2.5px var(--black);color:var(--paper);paint-order:stroke fill}
+
+  .btn{display:inline-flex;align-items:center;gap:.45em;font-family:var(--body);font-weight:800;font-size:1.02rem;
+    padding:.8em 1.4em;border:3px solid var(--black);border-radius:2px;cursor:pointer;
+    box-shadow:var(--shadow);transition:transform .12s ease, box-shadow .12s ease;white-space:nowrap;text-transform:uppercase;letter-spacing:.02em}
+  .btn:hover{transform:translate(3px,3px);box-shadow:3px 3px 0 var(--black)}
+  .btn:active{transform:translate(6px,6px);box-shadow:0 0 0 var(--black)}
+  .btn.gold{background:var(--gold);color:var(--black)}
+  .btn.tang{background:var(--tang);color:#fff}
+  .btn.lime{background:var(--lime);color:var(--black)}
+  .btn.paper{background:var(--paper);color:var(--black)}
+  .btn.ghost{background:transparent;color:var(--paper);border-color:var(--paper);box-shadow:none}
+  .btn.ghost:hover{background:var(--paper);color:var(--black);transform:none}
+
+  .stars{color:var(--gold);letter-spacing:.06em;-webkit-text-stroke:1px var(--black)}
+
+  /* ---------- NAV ---------- */
+  nav{position:sticky;top:0;z-index:60;background:var(--ink);border-bottom:3px solid var(--black)}
+  .nav-in{display:flex;align-items:center;justify-content:space-between;padding:.6rem 0;gap:1rem}
+  .brand{display:flex;align-items:center;gap:.55rem;font-family:var(--disp);font-size:1.15rem;text-transform:uppercase;line-height:.9}
+  .brand .mk{width:40px;height:40px;background:var(--tang);border:3px solid var(--black);display:grid;place-items:center;font-size:1.3rem;color:#fff;flex:none;transform:rotate(-4deg)}
+  .brand small{display:block;font-family:var(--hand);font-size:.9rem;text-transform:none;color:var(--gold);letter-spacing:0}
+  .nav-links{display:flex;gap:1.4rem;align-items:center;font-weight:700;font-size:.95rem}
+  .nav-links a{opacity:.85;transition:.15s} .nav-links a:hover{opacity:1;color:var(--gold)}
+  @media(max-width:920px){.nav-links{display:none}}
+
+  /* ---------- HERO ---------- */
+  .hero{position:relative;padding:clamp(2rem,5vw,4rem) 0 clamp(3rem,6vw,5rem);background:
+    radial-gradient(120% 90% at 80% -10%, rgba(255,90,44,.28), transparent 55%),
+    radial-gradient(90% 90% at -10% 110%, rgba(255,61,139,.22), transparent 55%);
+    overflow:hidden}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+  @media(max-width:900px){.hero-grid{grid-template-columns:1fr}}
+  .kicker{font-family:var(--hand);font-size:1.5rem;color:var(--gold);transform:rotate(-2deg);display:inline-block;margin-bottom:.3rem}
+  .hero h1{font-family:var(--disp);font-size:clamp(3.2rem,9.5vw,7rem);line-height:.86;text-transform:uppercase;margin:.1em 0 .35em}
+  .hero .lede{font-size:clamp(1.05rem,2vw,1.3rem);max-width:40ch;color:var(--paper);opacity:.92;margin-bottom:1.5rem;font-weight:500}
+  .hero-cta{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center}
+  .hero .rating{display:flex;align-items:center;gap:.6rem;margin-top:1.5rem;font-weight:600}
+  .hero .rating .stars{font-size:1.3rem}
+  .hero .rating span{font-size:.95rem;opacity:.85}
+
+  /* Huw figure */
+  .figure{position:relative;width:100%;max-width:520px;margin-inline:auto;filter:drop-shadow(12px 14px 0 rgba(0,0,0,.35))}
+  .figure .blob{position:absolute;inset:6% -4% -6% -4%;background:var(--tang);border:3px solid var(--black);transform:rotate(-4deg);z-index:0}
+  .figure .blob.two{background:var(--gold);inset:12% 8% 2% -10%;transform:rotate(5deg);z-index:0}
+  .figure img.huw{position:relative;z-index:2;width:100%}
+  .figure .cap{position:absolute;z-index:3;top:-4%;left:23%;width:52%;transform:rotate(-7deg)}
+  .figure .bubble{position:absolute;z-index:4;top:2%;right:-6%;background:var(--paper);color:var(--black);border:3px solid var(--black);
+    border-radius:16px;padding:.45rem .8rem;font-family:var(--hand);font-weight:700;font-size:1.5rem;box-shadow:var(--shadow);transform:rotate(4deg)}
+  .figure .bubble::after{content:"";position:absolute;left:16%;bottom:-14px;width:18px;height:18px;background:var(--paper);border-right:3px solid var(--black);border-bottom:3px solid var(--black);transform:rotate(35deg)}
+  .figure .arrow{position:absolute;z-index:4;bottom:8%;left:-16%;width:40%;color:var(--lime);transform:rotate(-4deg)}
+  .figure .me{position:absolute;z-index:4;bottom:2%;left:-20%;font-family:var(--hand);font-weight:700;font-size:1.5rem;color:var(--lime);transform:rotate(-8deg)}
+  @media(max-width:900px){.figure{max-width:400px}.figure .arrow,.figure .me{display:none}}
+
+  /* ---------- MARQUEE ---------- */
+  .marquee{background:var(--gold);color:var(--black);border-block:3px solid var(--black);overflow:hidden;padding:.7rem 0}
+  .mtrack{display:flex;width:max-content;white-space:nowrap;animation:scroll 32s linear infinite;font-family:var(--disp);font-size:1.35rem;text-transform:uppercase;letter-spacing:.02em}
+  .mtrack span{display:inline-flex;gap:1.6rem;padding-right:1.6rem}
+  .mtrack b{color:var(--tang);-webkit-text-stroke:1px var(--black)}
+  @keyframes scroll{to{transform:translateX(-50%)}}
+  .marquee:hover .mtrack{animation-play-state:paused}
+
+  /* ---------- SECTION SHELL ---------- */
+  section{padding:clamp(3rem,6.5vw,5.5rem) 0;position:relative}
+  .band-tang{background:var(--tang);color:var(--black)}
+  .band-paper{background:var(--paper);color:var(--ink)}
+  .band-plum{background:var(--ink2);color:var(--paper)}
+  .band-lime{background:var(--lime);color:var(--black)}
+  .band-gold{background:var(--gold);color:var(--black)}
+  .sec-h{font-family:var(--disp);font-size:clamp(2.2rem,6vw,4.2rem);text-transform:uppercase;line-height:.9;margin-bottom:.5em}
+  .sec-lead{font-size:1.1rem;max-width:52ch;font-weight:500}
+  .tag{display:inline-block;font-family:var(--hand);font-weight:700;font-size:1.5rem;transform:rotate(-2deg);margin-bottom:.2rem}
+
+  /* ---------- WHO IS HUW ---------- */
+  .who-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+  @media(max-width:820px){.who-grid{grid-template-columns:1fr}}
+  .who-photo{position:relative;background:var(--lime);border:3px solid var(--black);box-shadow:var(--shadow-lg);padding:1rem 1rem 0;transform:rotate(-2deg)}
+  .who-photo img{width:100%}
+  .who-photo .cap2{position:absolute;top:-4%;left:20%;width:56%;transform:rotate(-7deg);z-index:3}
+  .who p{font-size:1.12rem;margin-bottom:1rem;font-weight:500}
+  .who .sig{font-family:var(--hand);font-size:2rem;color:var(--tang);margin-top:.4rem}
+  .badges{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.3rem}
+  .badge{background:var(--paper);color:var(--black);border:3px solid var(--black);border-radius:2px;padding:.55rem .9rem;font-weight:800;box-shadow:4px 4px 0 var(--black);text-transform:uppercase;font-size:.82rem;transform:rotate(-1.5deg)}
+  .badge:nth-child(even){transform:rotate(2deg);background:var(--gold)}
+
+  /* ---------- DETAILS ---------- */
+  .facts{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+  @media(max-width:760px){.facts{grid-template-columns:repeat(2,1fr)}}
+  .fact{background:var(--paper);color:var(--ink);border:3px solid var(--black);box-shadow:var(--shadow);padding:1.4rem;position:relative}
+  .fact:nth-child(2){background:var(--gold)} .fact:nth-child(3){background:var(--lime)} .fact:nth-child(4){background:var(--pink);color:#fff}
+  .fact .ic{font-size:2rem;line-height:1}
+  .fact .k{font-weight:800;text-transform:uppercase;font-size:.72rem;letter-spacing:.12em;margin-top:.5rem;opacity:.75}
+  .fact .v{font-family:var(--disp);font-size:2rem;text-transform:uppercase;line-height:.95;margin:.15rem 0}
+  .fact .s{font-size:.86rem;font-weight:500}
+  .facts-note{margin-top:1.6rem;font-family:var(--hand);font-size:1.5rem;display:flex;align-items:center;gap:1.2rem;flex-wrap:wrap}
+
+  /* ---------- STOPS ---------- */
+  .stops{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+  @media(max-width:860px){.stops{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:560px){.stops{grid-template-columns:1fr}}
+  .stop{background:var(--paper);color:var(--ink);border:3px solid var(--black);box-shadow:var(--shadow);padding:1.4rem;transition:transform .14s ease, box-shadow .14s ease}
+  .stop:hover{transform:translate(-3px,-3px);box-shadow:9px 9px 0 var(--black)}
+  .stop .pin{font-size:2.2rem;line-height:1}
+  .stop h3{font-family:var(--disp);font-size:1.5rem;text-transform:uppercase;margin:.4rem 0 .35rem;line-height:.95}
+  .stop p{font-size:.95rem;font-weight:500}
+  .stop .quip{margin-top:.65rem;font-family:var(--hand);font-size:1.25rem;color:var(--tang)}
+
+  /* ---------- SCENE BAND ---------- */
+  .scene{position:relative;border-block:3px solid var(--black);overflow:hidden;height:clamp(240px,38vw,460px)}
+  .scene img{width:100%;height:100%;object-fit:cover;object-position:50% 52%}
+  .scene .cap{position:absolute;left:0;bottom:0;padding:1.2rem 1.4rem;max-width:min(90%,640px)}
+  .scene .cap .in{display:inline-block;background:var(--ink);color:var(--paper);border:3px solid var(--black);box-shadow:var(--shadow);padding:.6rem 1rem;font-family:var(--disp);text-transform:uppercase;font-size:clamp(1.1rem,3vw,1.9rem);line-height:.95}
+
+  /* ---------- WHY FUNNY ---------- */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+  @media(max-width:820px){.split{grid-template-columns:1fr}}
+  .vs{display:flex;flex-direction:column;gap:1rem}
+  .vsrow{border:3px solid var(--black);box-shadow:var(--shadow);padding:1.1rem 1.3rem;background:var(--paper);color:var(--ink)}
+  .vsrow.them{background:#e7dcc7}
+  .vsrow.us{background:var(--lime)}
+  .vsrow .lab{font-family:var(--disp);text-transform:uppercase;font-size:1.1rem;margin-bottom:.2rem}
+  .vsrow p{font-weight:600;font-size:.98rem}
+  .art{border:3px solid var(--black);box-shadow:var(--shadow-lg);transform:rotate(2deg);background:var(--paper)}
+  .art img{width:100%;display:block}
+
+  /* ---------- REVIEWS ---------- */
+  .rev-wall{columns:3;column-gap:1.3rem}
+  @media(max-width:900px){.rev-wall{columns:2}}
+  @media(max-width:600px){.rev-wall{columns:1}}
+  .review{break-inside:avoid;margin-bottom:1.3rem;background:var(--paper);color:var(--ink);border:3px solid var(--black);box-shadow:var(--shadow);padding:1.3rem}
+  .review:nth-child(3n+2){background:var(--gold)} .review:nth-child(4n+3){background:#fff}
+  .review .stars{font-size:1.1rem}
+  .review p{font-weight:600;font-size:1rem;margin:.5rem 0 .8rem}
+  .review .who{display:flex;align-items:center;gap:.6rem}
+  .review .av{width:38px;height:38px;border:3px solid var(--black);background:var(--tang);color:#fff;display:grid;place-items:center;font-family:var(--disp);font-size:1.1rem;flex:none}
+  .review .who b{display:block;font-size:.92rem} .review .who span{font-size:.76rem;opacity:.7;font-weight:600}
+  .rev-badges{display:flex;gap:.8rem;flex-wrap:wrap;justify-content:center;margin-bottom:2.2rem}
+
+  /* ---------- FAQ ---------- */
+  .faq{max-width:800px;margin-inline:auto;display:flex;flex-direction:column;gap:.9rem}
+  details{background:var(--ink);color:var(--paper);border:3px solid var(--black);box-shadow:var(--shadow)}
+  details summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;padding:1.1rem 1.3rem;font-family:var(--disp);text-transform:uppercase;font-size:1.15rem}
+  details summary::-webkit-details-marker{display:none}
+  details .plus{flex:none;width:30px;height:30px;background:var(--gold);color:var(--black);border:3px solid var(--black);display:grid;place-items:center;font-family:var(--disp);transition:transform .2s}
+  details[open] .plus{transform:rotate(45deg);background:var(--tang);color:#fff}
+  details p{padding:0 1.3rem 1.2rem;font-weight:500;opacity:.92}
+
+  /* ---------- BOOK ---------- */
+  .book-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+  @media(max-width:820px){.book-grid{grid-template-columns:1fr}}
+  .book h2{font-family:var(--disp);font-size:clamp(2.6rem,7vw,5rem);text-transform:uppercase;line-height:.88;margin-bottom:.35em}
+  .book .lede2{font-size:1.15rem;font-weight:600;max-width:34ch;margin-bottom:1.3rem}
+  .contact{font-family:var(--hand);font-size:1.7rem;line-height:1.5;margin-top:.8rem}
+  .contact a{border-bottom:4px solid var(--black)}
+  .card{background:var(--paper);color:var(--ink);border:3px solid var(--black);box-shadow:var(--shadow-lg);padding:1.7rem}
+  .card h3{font-family:var(--disp);text-transform:uppercase;font-size:1.6rem;margin-bottom:1rem}
+  .field{margin-bottom:.9rem}
+  .field label{display:block;font-weight:800;text-transform:uppercase;font-size:.72rem;letter-spacing:.1em;margin-bottom:.3rem}
+  .field input,.field select,.field textarea{width:100%;font-family:var(--body);font-size:1rem;font-weight:500;padding:.7rem .85rem;border:3px solid var(--black);background:#fff;color:var(--ink);border-radius:2px}
+  .field input:focus,.field select:focus,.field textarea:focus{outline:none;box-shadow:4px 4px 0 var(--tang)}
+  .frow{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+  .card .btn{width:100%;justify-content:center;margin-top:.3rem}
+
+  /* ---------- FOOTER ---------- */
+  footer{background:var(--black);color:var(--paper);padding:3rem 0 2rem;text-align:center;border-top:3px solid var(--tang)}
+  footer .brand{justify-content:center;margin-bottom:1rem}
+  footer .fnav{display:flex;gap:1.3rem;justify-content:center;flex-wrap:wrap;margin:1rem 0;font-weight:700;font-size:.95rem}
+  footer .fnav a:hover{color:var(--gold)}
+  footer small{display:block;opacity:.6;font-size:.82rem;margin-top:1rem;line-height:1.7}
+
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .6s ease,transform .6s ease}
+  .reveal.in{opacity:1;transform:none}
+  @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}.mtrack{animation:none}}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="wrap nav-in">
+    <a class="brand" href="#top"><span class="mk">H</span><span>Huw's Hysterical History<small>york's funniest tour</small></span></a>
+    <div class="nav-links">
+      <a href="#huw">Who's Huw?</a>
+      <a href="#tour">The Tour</a>
+      <a href="#stops">The Sights</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <a href="#book" class="btn gold">Book a tour</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div class="reveal">
+      <span class="kicker">York's daftest history lesson</span>
+      <h1 class="disp">York,<br>but <span class="hl t">actually</span><br><span class="hl g">funny.</span></h1>
+      <p class="lede">A 90-minute walking tour through 1,900 years of Vikings, plague and highwaymen, with all the boring bits binned. Led by Huw, the 16-year-old who somehow makes history a laugh.</p>
+      <div class="hero-cta">
+        <a href="#book" class="btn tang">Book a tour →</a>
+        <a href="#reviews" class="btn ghost">★ Read the reviews</a>
+      </div>
+      <div class="rating">
+        <span class="stars">★★★★★</span>
+        <span>Loved by everyone I've dragged round so far</span>
+      </div>
+    </div>
+    <div class="reveal">
+      <div class="figure">
+        <div class="blob"></div>
+        <div class="blob two"></div>
+        <svg class="cap" viewBox="0 0 240 130" aria-hidden="true"><g stroke="#3d2817" stroke-width="3.5" stroke-linejoin="round"><path d="M6 96 Q0 110 36 112 L156 104 Q120 90 58 91 Q26 92 6 96 Z" fill="#8a5a2b"/><path d="M40 92 Q20 38 122 33 Q214 29 216 66 Q217 85 199 93 Q120 101 40 92 Z" fill="#a06a30"/><path d="M122 35 Q120 66 150 92" fill="none" stroke-width="2" opacity=".45"/><path d="M122 35 Q152 60 202 90" fill="none" stroke-width="2" opacity=".45"/><path d="M122 35 Q96 62 82 92" fill="none" stroke-width="2" opacity=".45"/><circle cx="122" cy="33" r="6.5" fill="#6b4420"/></g></svg>
+        <div class="bubble">OI OI! 👋</div>
+        <img class="huw" src="assets/huw-sticker.png" alt="Huw, your York tour guide, grinning and giving a thumbs up">
+        <svg class="arrow" viewBox="0 0 120 60" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12 Q40 6 92 40"/><path d="M92 40 L76 34 M92 40 L84 24"/></svg>
+        <span class="me">that's me!</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true">
+  <div class="mtrack">
+    <span>Vikings <b>✦</b> The Shambles <b>✦</b> Guy Fawkes <b>✦</b> Dick Turpin <b>✦</b> Terrible puns <b>✦</b> Ghosts (allegedly) <b>✦</b> The Bar Walls <b>✦</b> Snickelways <b>✦</b> Clifford's Tower <b>✦</b> Actual history <b>✦</b> </span>
+    <span>Vikings <b>✦</b> The Shambles <b>✦</b> Guy Fawkes <b>✦</b> Dick Turpin <b>✦</b> Terrible puns <b>✦</b> Ghosts (allegedly) <b>✦</b> The Bar Walls <b>✦</b> Snickelways <b>✦</b> Clifford's Tower <b>✦</b> Actual history <b>✦</b> </span>
+  </div>
+</div>
+
+<!-- WHO IS HUW -->
+<section class="band-paper" id="huw">
+  <div class="wrap who-grid">
+    <div class="reveal who-photo">
+      <svg class="cap2" viewBox="0 0 240 130" aria-hidden="true"><g stroke="#3d2817" stroke-width="3.5" stroke-linejoin="round"><path d="M6 96 Q0 110 36 112 L156 104 Q120 90 58 91 Q26 92 6 96 Z" fill="#8a5a2b"/><path d="M40 92 Q20 38 122 33 Q214 29 216 66 Q217 85 199 93 Q120 101 40 92 Z" fill="#a06a30"/><circle cx="122" cy="33" r="6.5" fill="#6b4420"/></g></svg>
+      <img src="assets/huw-sticker.png" alt="Huw grinning with a thumbs up">
+    </div>
+    <div class="reveal who">
+      <span class="tag" style="color:var(--tang)">Right then, hello.</span>
+      <h2 class="sec-h">Who on earth<br>is Huw?</h2>
+      <p>I'm Huw. I'm 16, I'm from York, and I've spent my whole life walking past this stuff and actually paying attention. I'm the sort of person who reads the plaque, remembers the weird bit, and then can't wait to tell you about it (loudly, in the street).</p>
+      <p>This is my first proper business, booking form and everything, so every single tour genuinely means the world. What you get: real history, told well, by someone who's actually excited about it and won't make you feel daft for asking questions.</p>
+      <p class="sig">See you by the Minster.</p>
+      <div class="badges">
+        <span class="badge">100% York born</span>
+        <span class="badge">90 mins of jokes</span>
+        <span class="badge">0 capes owned</span>
+        <span class="badge">Nan-approved</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TOUR DETAILS -->
+<section class="band-plum" id="tour">
+  <div class="wrap">
+    <span class="tag" style="color:var(--gold)">The important bits</span>
+    <h2 class="sec-h">Everything you need<br>to know</h2>
+    <div class="facts reveal">
+      <div class="fact"><span class="ic">🕘</span><span class="k">How long</span><span class="v">90 mins</span><span class="s">Long enough for the good stuff, short enough for young legs.</span></div>
+      <div class="fact"><span class="ic">📅</span><span class="k">When</span><span class="v">Daily</span><span class="s">11am &amp; 2pm, plus 6pm on Fridays &amp; Saturdays.</span></div>
+      <div class="fact"><span class="ic">💷</span><span class="k">How much</span><span class="v">£12</span><span class="s">Adults · £6 under-16s · under-5s go free.</span></div>
+      <div class="fact"><span class="ic">📍</span><span class="k">Meet at</span><span class="v">The Minster</span><span class="s">By the South Door of the cathedral you cannot miss.</span></div>
+    </div>
+    <p class="facts-note"><span>Small groups, max 15. Rain? We're in Yorkshire, bring a coat.</span><a href="#book" class="btn gold">Grab your spot →</a></p>
+  </div>
+</section>
+
+<!-- STOPS -->
+<section class="band-tang" id="stops">
+  <div class="wrap">
+    <span class="tag">The greatest hits</span>
+    <h2 class="sec-h">What you'll see<br>(and what I'll say too loud)</h2>
+    <div class="stops">
+      <div class="stop reveal"><div class="pin">🥩</div><h3>The Shambles</h3><p>A wonky medieval street so old and crooked it inspired Diagon Alley in Harry Potter. Once full of butchers, now full of tourists holding sausage rolls.</p><p class="quip">"Mind your head. And the ghosts. Mostly your head."</p></div>
+      <div class="stop reveal"><div class="pin">⛪</div><h3>York Minster</h3><p>The biggest Gothic cathedral in Northern Europe. It took 250 years to build, which is still faster than most modern roadworks in York.</p><p class="quip">"Look up. No, further. There you go."</p></div>
+      <div class="stop reveal"><div class="pin">🍺</div><h3>The Golden Fleece</h3><p>Reputedly the most haunted pub in York. At least five ghosts, allegedly. I'm not scared of any of them (in daylight).</p><p class="quip">"That's not a draught. That's Lady Peckett."</p></div>
+      <div class="stop reveal"><div class="pin">🏰</div><h3>Clifford's Tower</h3><p>A castle on a hill with a grim past and a spectacular view. Great for photos, terrible for anyone historically named Clifford.</p><p class="quip">"1,000 years of drama. Fewer steps than you'd fear."</p></div>
+      <div class="stop reveal"><div class="pin">🧱</div><h3>The Bar Walls</h3><p>The longest medieval town walls in England. Traitors' heads used to go on spikes above the gates. These days it's mostly pigeons.</p><p class="quip">"Micklegate Bar: not a bar. I know. I'm sorry."</p></div>
+      <div class="stop reveal"><div class="pin">🚶</div><h3>The Snickelways</h3><p>York's secret little alleyways with a name someone made up in the 1980s. I know the shortcuts, the stories, and which one smells of Betty's.</p><p class="quip">"Follow me. If I vanish, that's normal."</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SCENE BAND 1 -->
+<div class="scene reveal">
+  <img src="assets/group-shambles.jpg" alt="A laughing tour group led down The Shambles in York">
+  <div class="cap"><span class="in">Yep. This is a normal Tuesday.</span></div>
+</div>
+
+<!-- THE SAYING / WHY FUNNY -->
+<section class="band-lime">
+  <div class="wrap split">
+    <div class="reveal">
+      <span class="tag">Everyone else does spooky</span>
+      <h2 class="sec-h">I do <span class="hl t">funny.</span></h2>
+      <p style="font-weight:600;font-size:1.08rem;margin-bottom:1.3rem">There are roughly nine hundred ghost tours in York. They're great. But if you'd rather laugh than be lightly terrified by a grown man in a cape, this is your tour. Same real history (Romans, Vikings, plots and plagues), just delivered by someone who's genuinely fun to walk around with.</p>
+      <div class="vs">
+        <div class="vsrow them"><div class="lab">The other tours</div><p>Capes. Fog machines. A bloke doing a scary voice for 90 minutes straight.</p></div>
+        <div class="vsrow us"><div class="lab">This tour</div><p>Real history, proper jokes, local shortcuts, and zero jump-scares (unless you count the gift-shop prices).</p></div>
+      </div>
+    </div>
+    <div class="reveal art"><img src="assets/group-walls.jpg" alt="A happy tour group walking York's medieval city walls"></div>
+  </div>
+</section>
+
+<!-- FUN FACT STRIP -->
+<section class="band-plum" style="text-align:center">
+  <div class="wrap">
+    <span class="tag" style="color:var(--gold)">The one fact you'll actually remember</span>
+    <h2 class="disp" style="font-size:clamp(1.8rem,5vw,3.6rem);line-height:1;max-width:22ch;margin:.4em auto .5em">In York the streets are <span class="hl g">gates</span>, the gates are <span class="hl t">bars</span>, and the bars are <span class="hl p">pubs</span>.</h2>
+    <p style="max-width:44ch;margin:0 auto;font-weight:500;opacity:.9">Nobody's quite sure why. I have a theory. It is not historically verified, but it is very entertaining, and honestly that's the whole pitch.</p>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="band-plum" id="reviews" style="padding-top:0">
+  <div class="wrap" style="text-align:center">
+    <span class="tag" style="color:var(--gold)">Don't take my word for it</span>
+    <h2 class="sec-h">People said<br>nice things</h2>
+    <div class="rev-badges">
+      <span class="badge">★★★★★ average</span>
+      <span class="badge">"Genuinely funny"</span>
+      <span class="badge">Voted best by my nan</span>
+      <span class="badge">0 people bored*</span>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="rev-wall">
+      <div class="review"><span class="stars">★★★★★</span><p>"Booked it as a joke for a stag-do warm-up. Learned more about York than three years of school and laughed the entire way round. Huw is an absolute legend in the making."</p><div class="who"><span class="av">M</span><div><b>Marcus T.</b><span>Leeds · TripAdvisor</span></div></div></div>
+      <div class="review"><span class="stars">★★★★★</span><p>"Did the ghost tour on Friday and this on Saturday. This one was funnier and I didn't have nightmares. The gates-bars-pubs thing genuinely broke my brain."</p><div class="who"><span class="av">P</span><div><b>Priya S.</b><span>London · Google</span></div></div></div>
+      <div class="review"><span class="stars">★★★★★</span><p>"Our kids (7 and 10) listened for the WHOLE 90 minutes, which has never happened on any tour, ever. Worth ten times what we paid. Huw even remembered their names."</p><div class="who"><span class="av">D</span><div><b>The Dawsons</b><span>Manchester · TripAdvisor</span></div></div></div>
+      <div class="review"><span class="stars">★★★★★</span><p>"I'm a local and I STILL learned things. Took my mum for her birthday. She's now telling everyone about Dick Turpin like she discovered him herself."</p><div class="who"><span class="av">C</span><div><b>Claire H.</b><span>York · Google</span></div></div></div>
+      <div class="review"><span class="stars">★★★★★</span><p>"Genuinely one of the best tour guides I've had anywhere in Europe, and he's sixteen. Cannot wait to say I did his tour before he was famous."</p><div class="who"><span class="av">R</span><div><b>Rob &amp; Elena</b><span>Bristol · TripAdvisor</span></div></div></div>
+      <div class="review"><span class="stars">★★★★★</span><p>"Booked for a rainy afternoon expecting to be underwhelmed. Left with sore cheeks from laughing. The Golden Fleece bit alone was worth it."</p><div class="who"><span class="av">A</span><div><b>Amara O.</b><span>Birmingham · Google</span></div></div></div>
+      <div class="review"><span class="stars">★★★★★</span><p>"Perfect first thing to do when you arrive in York, gives you the lay of the land and all the good stories. We planned our whole weekend around Huw's tips."</p><div class="who"><span class="av">T</span><div><b>Tom &amp; Jules</b><span>Edinburgh · TripAdvisor</span></div></div></div>
+      <div class="review"><span class="stars">★★★★★</span><p>"Funny, clever, and clearly loves this city. Do yourself a favour and book him before the queues get silly. Best £12 we spent all weekend."</p><div class="who"><span class="av">S</span><div><b>Sophie L.</b><span>Cardiff · Google</span></div></div></div>
+      <div class="review"><span class="stars">★★★★★</span><p>"He's got the patter of a lad twice his age. Take a bottle of water, you'll be laughing too much to drink on the walk. Bravo Huw."</p><div class="who"><span class="av">N</span><div><b>Neil D.</b><span>Newcastle · TripAdvisor</span></div></div></div>
+    </div>
+    <p style="text-align:center;font-family:var(--hand);font-size:1.4rem;color:var(--gold);margin-top:.5rem">*I'm just getting started, so be one of the first to leave a real one.</p>
+  </div>
+</section>
+
+<!-- SCENE BAND 2 -->
+<div class="scene reveal">
+  <img src="assets/group-minster.jpg" alt="A tour group laughing in front of York Minster">
+  <div class="cap"><span class="in">See you by the Minster.</span></div>
+</div>
+
+<!-- FAQ -->
+<section class="band-gold" id="faq">
+  <div class="wrap" style="text-align:center">
+    <span class="tag" style="color:var(--tang)">Sensible questions</span>
+    <h2 class="sec-h">The bits people ask</h2>
+  </div>
+  <div class="wrap">
+    <div class="faq reveal">
+      <details open><summary>Is it really OK for kids?<span class="plus">+</span></summary><p>Completely. It's funny, not scary. No gore, no jump-scares, nothing that'll cause a 3am wake-up. Kids tend to love it because I talk to them, not over them. Under-5s go free.</p></details>
+      <details><summary>How do I book?<span class="plus">+</span></summary><p>Use the form below, or just text me. I'll confirm your date and time by message. Tours run most days in good weather, so tell me when you're around.</p></details>
+      <details><summary>What if it rains?<span class="plus">+</span></summary><p>This is Yorkshire, so we mostly carry on with a coat and a good attitude. If the weather's genuinely wild, I'll message you to rebook, no charge.</p></details>
+      <details><summary>Where do we meet?<span class="plus">+</span></summary><p>Outside York Minster, by the South Door. It's the enormous cathedral in the middle of town that you honestly cannot miss. I'll send the exact spot when you book.</p></details>
+      <details><summary>Can you do private groups, birthdays or work do's?<span class="plus">+</span></summary><p>Yes please, they're my favourite. Private tours for families, birthdays, hen and stag warm-ups and team outings all welcome. Put the details in the form and I'll sort a price.</p></details>
+      <details><summary>Do I need to be fit?<span class="plus">+</span></summary><p>Not really. It's a gentle 90-minute stroll on flat-ish streets and cobbles, with plenty of stops (to talk, mostly). Comfy shoes help. Tell me about any access needs and I'll adapt the route.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- BOOK -->
+<section class="band-tang" id="book">
+  <div class="wrap book-grid">
+    <div class="reveal">
+      <span class="tag">Right, come on then</span>
+      <h2 class="book">Come get lost<br>with Huw.</h2>
+      <p class="lede2">Pick a rough date, tell me how many of you there are, and I'll confirm the time. First tours are filling up, so be one of the good reviews.</p>
+      <p class="contact">Or just text me:<br>📱 <a href="tel:+447511713115">07511 713115</a><br>📧 <a href="mailto:huw@huwsyork.co.uk?subject=York%20tour%20booking">huw@huwsyork.co.uk</a></p>
+    </div>
+    <div class="reveal card">
+      <h3>Request your tour</h3>
+      <form id="bookform" action="https://formsubmit.co/huw@huwsyork.co.uk" method="POST">
+        <div class="field"><label for="name">Your name</label><input id="name" name="name" required placeholder="Jane Smith"></div>
+        <div class="frow">
+          <div class="field"><label for="date">Rough date</label><input id="date" name="date" type="date" required></div>
+          <div class="field"><label for="people">How many?</label><select id="people" name="people"><option>1–2</option><option>3–5</option><option>6–10</option><option>11–15</option><option>Bigger group</option></select></div>
+        </div>
+        <div class="field"><label for="contact">Email or phone</label><input id="contact" name="contact" required placeholder="So I can confirm"></div>
+        <div class="field"><label for="msg">Anything else? (optional)</label><textarea id="msg" name="message" rows="2" placeholder="Birthday, kids' ages, access needs…"></textarea></div>
+        <button type="submit" class="btn tang">Send booking request →</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#top" style="color:var(--paper)"><span class="mk">H</span><span>Huw's Hysterical History<small>york's funniest tour</small></span></a>
+    <div class="fnav"><a href="#huw">Who's Huw?</a><a href="#tour">The Tour</a><a href="#stops">The Sights</a><a href="#reviews">Reviews</a><a href="#book">Book</a></div>
+    <small>Walking tours of York, England · Meet at York Minster · 07511 713115 · huw@huwsyork.co.uk<br>© 2026 Huw's Hysterical History · Made with far too much enthusiasm.</small>
+  </div>
+</footer>
+
+<script>
+  const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+  document.querySelectorAll('#faq details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)document.querySelectorAll('#faq details').forEach(o=>{if(o!==d)o.open=false})}));
+  document.getElementById('bookform').addEventListener('submit',function(e){
+    if(this.action.includes('huw@huwsyork.co.uk')){e.preventDefault();const b=this.querySelector('button');b.textContent="Thanks! Huw will be in touch 🎉";b.style.background="var(--lime)";b.style.color="var(--black)"}
+  });
+</script>
+</body>
+</html>
